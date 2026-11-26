@@ -1,0 +1,147 @@
+# fef2_alt sum v2. E per cell; dE = E(C) - E(tau C) [meV/cell]; S = 2; J in the S = 2 convention; Sears labels:
+#   J7a = FF path (linear Fe-F...F-Fe), J7b = perp path. S_int = d110 + 2 d111 + ... = -dE(P1)/32 = -dE(nA-nB)/16;
+#   S_half = d110 - 2 d111 + ... = -dE(H1)/64.  LSWT peak chiral splitting at (1/4,1/4,L): 8|S_int| (L integer),
+#   8|S_half| (L half-integer).  Sears et al. (H,H,1.5): |J7a - J7b| = 5 ueV illustrative (no error bar) <-> 40 ueV.
+== A  variant A U 4.51 u 0.3008929724 ecut 90/1080 k 4 2 8 nr 144 288 72 nrs 80 160 40 conv 1.0d-10 beta 0.3
+   neel  E =     -3584.53743992 Ry  conv 1  it 19  min ov 1.0000  |m| 3.781-3.781  -TS 0.0 Ry  OK
+   P1    E =     -3584.53121154 Ry  conv 1  it 21  min ov 0.9998  |m| 3.781-3.793  -TS 0.0 Ry  OK
+   tP1   E =     -3584.53115720 Ry  conv 1  it 22  min ov 1.0000  |m| 3.781-3.793  -TS 0.0 Ry  OK
+   P1s   E =     -3584.53121154 Ry  conv 1  it 21  min ov 0.9998  |m| 3.781-3.793  -TS 0.0 Ry  OK
+   P2    E =     -3584.53135995 Ry  conv 1  it 22  min ov 0.9998  |m| 3.784-3.790  -TS 0.0 Ry  OK
+   tP2   E =     -3584.53130640 Ry  conv 1  it 21  min ov 1.0000  |m| 3.784-3.791  -TS 0.0 Ry  OK
+   nA    E =     -3584.53436932 Ry  conv 1  it 21  min ov 0.9998  |m| 3.781-3.793  -TS 0.0 Ry  OK
+   nB    E =     -3584.53434167 Ry  conv 1  it 21  min ov 1.0000  |m| 3.781-3.793  -TS 0.0 Ry  OK
+   ZA    E =     -3584.53123807 Ry  conv 1  it 22  min ov 1.0000  |m| 3.781-3.793  -TS 0.0 Ry  OK
+   ZB    E =     -3584.53123807 Ry  conv 1  it 22  min ov 1.0000  |m| 3.781-3.793  -TS 0.0 Ry  OK
+== k6  variant k6 U 4.51 u 0.3008929724 ecut 90/1080 k 6 3 10 nr 144 288 72 nrs 80 160 40 conv 1.0d-10 beta 0.3
+   P1    E =     -3584.53121343 Ry  conv 1  it 21  min ov 0.9998  |m| 3.781-3.793  -TS 0.0 Ry  OK
+   tP1   E =     -3584.53115911 Ry  conv 1  it 21  min ov 1.0000  |m| 3.781-3.793  -TS 0.0 Ry  OK
+== e110  variant e110 U 4.51 u 0.3008929724 ecut 110/1320 k 4 2 8 nr 150 300 80 nrs 90 180 48 conv 1.0d-10 beta 0.3
+   P1    E =     -3584.53505808 Ry  conv 1  it 21  min ov 0.9998  |m| 3.781-3.793  -TS 0.0 Ry  OK
+   tP1   E =     -3584.53500372 Ry  conv 1  it 22  min ov 1.0000  |m| 3.781-3.794  -TS 0.0 Ry  OK
+== c12  variant c12 U 4.51 u 0.3008929724 ecut 90/1080 k 4 2 8 nr 144 288 72 nrs 80 160 40 conv 1.0d-12 beta 0.2
+   P1    E =     -3584.53121154 Ry  conv 1  it 31  min ov 0.9998  |m| 3.781-3.793  -TS 0.0 Ry  OK
+   tP1   E =     -3584.53115720 Ry  conv 1  it 31  min ov 1.0000  |m| 3.781-3.793  -TS 0.0 Ry  OK
+== H  variant H cell R8 U 4.51 u 0.3008929724 ecut 90/1080 k 4 2 4 nr 144 288 144 nrs 80 160 80 conv 1.0d-10 beta 0.3
+   I1    E =     -7169.06242307 Ry  conv 1  it 22  min ov 0.9998  |m| 3.781-3.793  -TS 0.0 Ry  OK
+   tI1   E =     -7169.06231439 Ry  conv 1  it 23  min ov 1.0000  |m| 3.781-3.793  -TS 0.0 Ry  OK
+   H1    E =     -7169.06271032 Ry  conv 1  it 24  min ov 1.0000  |m| 3.781-3.793  -TS 0.0 Ry  OK
+   tH1   E =     -7169.06258997 Ry  conv 1  it 35  min ov 1.0000  |m| 3.781-3.793  -TS 0.0 Ry  OK
+== U3  variant U3 cell R4 U 3.0 u 0.3008929724 ecut 90/1080 k 4 2 8 nr 144 288 72 nrs 80 160 40 conv 1.0d-10 beta 0.3
+   neel  E =     -3584.64072158 Ry  conv 1  it 19  min ov 1.0008  |m| 3.751-3.751  -TS 0.0 Ry  OK
+   P1    E =     -3584.63214363 Ry  conv 1  it 20  min ov 1.0000  |m| 3.750-3.769  -TS 0.0 Ry  OK
+   tP1   E =     -3584.63207201 Ry  conv 1  it 20  min ov 1.0006  |m| 3.751-3.769  -TS 0.0 Ry  OK
+   nA    E =     -3584.63649350 Ry  conv 1  it 20  min ov 1.0000  |m| 3.751-3.769  -TS 0.0 Ry  OK
+   nB    E =     -3584.63645695 Ry  conv 1  it 20  min ov 1.0000  |m| 3.751-3.769  -TS 0.0 Ry  OK
+== U4  variant U4 cell R4 U 4.0 u 0.3008929724 ecut 90/1080 k 4 2 8 nr 144 288 72 nrs 80 160 40 conv 1.0d-10 beta 0.3
+   neel  E =     -3584.57085869 Ry  conv 1  it 19  min ov 1.0012  |m| 3.772-3.772  -TS 0.0 Ry  OK
+   P1    E =     -3584.56392450 Ry  conv 1  it 21  min ov 1.0002  |m| 3.771-3.785  -TS 0.0 Ry  OK
+   tP1   E =     -3584.56386441 Ry  conv 1  it 21  min ov 1.0004  |m| 3.772-3.786  -TS 0.0 Ry  OK
+   nA    E =     -3584.56744020 Ry  conv 1  it 20  min ov 1.0004  |m| 3.772-3.785  -TS 0.0 Ry  OK
+   nB    E =     -3584.56740960 Ry  conv 1  it 20  min ov 1.0004  |m| 3.772-3.785  -TS 0.0 Ry  OK
+== U5  variant U5 cell R4 U 5.0 u 0.3008929724 ecut 90/1080 k 4 2 8 nr 144 288 72 nrs 80 160 40 conv 1.0d-10 beta 0.3
+   neel  E =     -3584.50661328 Ry  conv 1  it 20  min ov 1.0000  |m| 3.790-3.790  -TS 0.0 Ry  OK
+   P1    E =     -3584.50099310 Ry  conv 1  it 21  min ov 0.9998  |m| 3.790-3.801  -TS 0.0 Ry  OK
+   tP1   E =     -3584.50094405 Ry  conv 1  it 21  min ov 1.0000  |m| 3.790-3.801  -TS 0.0 Ry  OK
+   nA    E =     -3584.50384258 Ry  conv 1  it 21  min ov 0.9998  |m| 3.790-3.801  -TS 0.0 Ry  OK
+   nB    E =     -3584.50381763 Ry  conv 1  it 21  min ov 1.0000  |m| 3.790-3.801  -TS 0.0 Ry  OK
+== U6  variant U6 cell R4 U 6.0 u 0.3008929724 ecut 90/1080 k 4 2 8 nr 144 288 72 nrs 80 160 40 conv 1.0d-10 beta 0.3
+   neel  E =     -3584.44728989 Ry  conv 1  it 19  min ov 1.0004  |m| 3.806-3.806  -TS 0.0 Ry  OK
+   P1    E =     -3584.44273238 Ry  conv 1  it 22  min ov 1.0001  |m| 3.806-3.815  -TS 0.0 Ry  OK
+   tP1   E =     -3584.44269323 Ry  conv 1  it 21  min ov 1.0004  |m| 3.806-3.815  -TS 0.0 Ry  OK
+   nA    E =     -3584.44504342 Ry  conv 1  it 22  min ov 1.0001  |m| 3.806-3.815  -TS 0.0 Ry  OK
+   nB    E =     -3584.44502354 Ry  conv 1  it 21  min ov 1.0004  |m| 3.806-3.815  -TS 0.0 Ry  OK
+== U7  variant U7 cell R4 U 7.0 u 0.3008929724 ecut 90/1080 k 4 2 8 nr 144 288 72 nrs 80 160 40 conv 1.0d-10 beta 0.3
+   neel  E =     -3584.39234587 Ry  conv 1  it 19  min ov 1.0009  |m| 3.821-3.821  -TS 0.0 Ry  OK
+   P1    E =     -3584.38865610 Ry  conv 1  it 22  min ov 1.0005  |m| 3.821-3.828  -TS 0.0 Ry  OK
+   tP1   E =     -3584.38862556 Ry  conv 1  it 22  min ov 1.0007  |m| 3.821-3.828  -TS 0.0 Ry  OK
+   nA    E =     -3584.39052771 Ry  conv 1  it 21  min ov 1.0001  |m| 3.821-3.828  -TS 0.0 Ry  OK
+   nB    E =     -3584.39051220 Ry  conv 1  it 21  min ov 1.0001  |m| 3.821-3.828  -TS 0.0 Ry  OK
+== H6  variant H6 cell R8 U 6.0 u 0.3008929724 ecut 90/1080 k 4 2 4 nr 144 288 144 nrs 80 160 80 conv 1.0d-10 beta 0.3
+   H1    E =     -7168.88571570 Ry  conv 1  it 27  min ov 1.0001  |m| 3.806-3.814  -TS 0.0 Ry  OK
+   tH1   E =     -7168.88563331 Ry  conv 1  it 39  min ov 1.0001  |m| 3.806-3.815  -TS 0.0 Ry  OK
+== H7  variant H7 cell R8 U 7.0 u 0.3008929724 ecut 90/1080 k 4 2 4 nr 144 288 144 nrs 80 160 80 conv 1.0d-10 beta 0.3
+   H1    E =     -7168.77753406 Ry  conv 1  it 25  min ov 1.0005  |m| 3.820-3.827  -TS 0.0 Ry  OK
+   tH1   E =     -7168.77747164 Ry  conv 1  it 37  min ov 1.0005  |m| 3.821-3.827  -TS 0.0 Ry  OK
+== O1  variant O1 cell R4 U 4.51 u 0.3008929724 ecut 90/1080 k 4 2 8 nr 144 288 72 nrs 80 160 40 conv 1.0d-10 beta 0.3
+orbital class 1 (c111_ud E-Emin 136.53 meV/Fe): sub0 0.000 0.000 -0.000 1.000 -0.000  sub1 0.000 -0.000 -0.000 -1.000 0.000
+   neel  E =     -3584.45716353 Ry  conv 1  it 18  min ov 1.0000  |m| 3.787-3.787  -TS 0.0 Ry  OK
+   P1    E =     -3584.44920288 Ry  conv 1  it 17  min ov 1.0000  |m| 3.786-3.800  -TS 0.0 Ry  OK
+   tP1   E =     -3584.44911935 Ry  conv 1  it 17  min ov 1.0000  |m| 3.787-3.801  -TS 0.0 Ry  OK
+   nA    E =     -3584.45322656 Ry  conv 1  it 17  min ov 1.0000  |m| 3.787-3.800  -TS 0.0 Ry  OK
+   nB    E =     -3584.45318415 Ry  conv 1  it 16  min ov 1.0000  |m| 3.787-3.801  -TS 0.0 Ry  OK
+   ZA    E =     -3584.44919559 Ry  conv 1  it 16  min ov 1.0000  |m| 3.786-3.801  -TS 0.0 Ry  OK
+   ZB    E =     -3584.44919559 Ry  conv 1  it 16  min ov 1.0000  |m| 3.786-3.801  -TS 0.0 Ry  OK
+== O2  variant O2 cell R4 U 4.51 u 0.3008929724 ecut 90/1080 k 4 2 8 nr 144 288 72 nrs 80 160 40 conv 1.0d-10 beta 0.3
+orbital class 2 (c111_ud E-Emin 171.07 meV/Fe): sub0 0.000 -0.707 -0.707 -0.000 -0.000  sub1 0.000 -0.707 0.707 0.000 0.000
+   neel  E =     -3584.43685290 Ry  conv 1  it 16  min ov 0.9998  |m| 3.790-3.790  -TS 0.0 Ry  OK
+   P1    E =     -3584.43286643 Ry  conv 1  it 16  min ov 0.9998  |m| 3.790-3.800  -TS 0.0 Ry  OK
+   tP1   E =     -3584.43281217 Ry  conv 1  it 16  min ov 0.9998  |m| 3.790-3.800  -TS 0.0 Ry  OK
+   nA    E =     -3584.43490322 Ry  conv 1  it 16  min ov 0.9998  |m| 3.790-3.800  -TS 0.0 Ry  OK
+   nB    E =     -3584.43487558 Ry  conv 1  it 16  min ov 0.9998  |m| 3.790-3.800  -TS 0.0 Ry  OK
+
+== pair differences: dE (meV/cell) and the shell sum it measures (ueV)
+   A     P1   dE =   -0.7393   S_int  =   +23.10 ueV   peak splitting  184.8 ueV
+   A     P2   dE =   -0.7286   S_int  =   +22.77 ueV   peak splitting  182.1 ueV
+   A     near dE =   -0.3762   S_int  =   +23.51 ueV   peak splitting  188.1 ueV
+   H     H1   dE =   -1.6374   S_half =   +25.59 ueV   peak splitting  204.7 ueV
+   H     I1   dE =   -1.4787   S_int  =   +23.10 ueV   peak splitting  184.8 ueV
+   H6    H1   dE =   -1.1210   S_half =   +17.52 ueV   peak splitting  140.1 ueV
+   H7    H1   dE =   -0.8493   S_half =   +13.27 ueV   peak splitting  106.2 ueV
+   O1    P1   dE =   -1.1365   S_int  =   +35.52 ueV   peak splitting  284.1 ueV
+   O1    near dE =   -0.5770   S_int  =   +36.06 ueV   peak splitting  288.5 ueV
+   O2    P1   dE =   -0.7382   S_int  =   +23.07 ueV   peak splitting  184.6 ueV
+   O2    near dE =   -0.3761   S_int  =   +23.50 ueV   peak splitting  188.0 ueV
+   U3    P1   dE =   -0.9744   S_int  =   +30.45 ueV   peak splitting  243.6 ueV
+   U3    near dE =   -0.4973   S_int  =   +31.08 ueV   peak splitting  248.6 ueV
+   U4    P1   dE =   -0.8176   S_int  =   +25.55 ueV   peak splitting  204.4 ueV
+   U4    near dE =   -0.4163   S_int  =   +26.02 ueV   peak splitting  208.2 ueV
+   U5    P1   dE =   -0.6674   S_int  =   +20.85 ueV   peak splitting  166.8 ueV
+   U5    near dE =   -0.3395   S_int  =   +21.22 ueV   peak splitting  169.7 ueV
+   U6    P1   dE =   -0.5327   S_int  =   +16.65 ueV   peak splitting  133.2 ueV
+   U6    near dE =   -0.2705   S_int  =   +16.91 ueV   peak splitting  135.2 ueV
+   U7    P1   dE =   -0.4155   S_int  =   +12.98 ueV   peak splitting  103.9 ueV
+   U7    near dE =   -0.2110   S_int  =   +13.19 ueV   peak splitting  105.5 ueV
+   c12   P1   dE =   -0.7393   S_int  =   +23.10 ueV   peak splitting  184.8 ueV
+   e110  P1   dE =   -0.7396   S_int  =   +23.11 ueV   peak splitting  184.9 ueV
+   k6    P1   dE =   -0.7391   S_int  =   +23.10 ueV   peak splitting  184.8 ueV
+   null (translation)  E(P1s) - E(P1) =   +0.0000 meV/cell
+   null (symmetry)     E(ZA) - E(ZB)  =   +0.0000 meV/cell
+
+== E(config) - E(neel) per Fe (meV), variant A: DFT vs Heisenberg model of the production fit (U 4.51, J7 averaged)
+   P1    DFT    10.593  model    10.650  diff  -0.057
+   tP1   DFT    10.685  model    10.650  diff  +0.036
+   P1s   DFT    10.593  model    10.650  diff  -0.057
+   P2    DFT    10.340  model    10.398  diff  -0.058
+   tP2   DFT    10.431  model    10.398  diff  +0.033
+   nA    DFT     5.222  model     5.262  diff  -0.040
+   nB    DFT     5.269  model     5.262  diff  +0.007
+   ZA    DFT    10.548  model    10.587  diff  -0.040
+   ZB    DFT    10.548  model    10.587  diff  -0.040
+
+== pilot verdict (durum_FeF2_altermanyet.md section 4b)
+   dE(A,P1) -0.7393  noise 0.0003  |P1-P2| 0.0107  Heisenberg |2dE(near)-dE(P1)| 0.0131  sign stable True  S/N 2717 -> RESOLVED
+
+== U scan (R4): S_int from stripe and near-Neel pairs; production-fit J2, (J7a+J7b)/2 = J7avg (fef2_J.dat, J(S=2))
+   U     S_int(P1)  S_int(near)  near/P1   J2      J7avg   S_int/J2  S_int/J7avg   E(P1)-E(neel) DFT/model per Fe
+   3.0     +30.45     +31.08     1.021   0.9329  0.0226   0.0326    1.345      14.589 / 14.668
+   4.0     +25.55     +26.02     1.018   0.7542  0.0179   0.0339    1.428      11.793 / 11.857
+   4.51    +23.10     +23.51     1.018   0.6774  0.0158   0.0341    1.458      10.593 / 10.650
+   5.0     +20.85     +21.22     1.017   0.6113  0.0141   0.0341    1.481      9.558 / 9.609
+   6.0     +16.65     +16.91     1.016   0.4957  0.0110   0.0336    1.512      7.751 / 7.791
+   7.0     +12.98     +13.19     1.016   0.4013  0.0085   0.0324    1.525      6.275 / 6.306
+
+== L dependence (R8, U 4.51)
+   commensurability check: S_int(R8, I1) = +23.104 ueV vs S_int(R4, P1) = +23.104 ueV  (diff +0.000 ueV; must be ~0)
+   S_int  = d110 + 2 d111 + 2 d112 ... =   +23.10 ueV  -> peak splitting (1/4,1/4,1)    184.8 ueV
+   S_half = d110 - 2 d111 + 2 d112 ... =   +25.59 ueV  -> peak splitting (1/4,1/4,1.5)  204.7 ueV
+   d110 + 2 d112 + ... = (S_int + S_half)/2 =   +24.34 ueV ;  d111 + d113 + ... = (S_int - S_half)/4 =    -0.62 ueV
+   (Sears model assumes d111 = 0, i.e. an L-independent splitting; here S_half/S_int = 1.107)
+
+== orbital dependence (R4, U 4.51): every Fe in an excited minority-orbital class vs the ground-state target (A)
+   A    target (ground)                  S_int(P1)   +23.10 ueV  S_int(near)   +23.51 ueV  near/P1 1.018  null ZA-ZB +0.0000  E(neel)-E(neel,A) +0.00 meV/Fe
+   O1   class 1 (c111_ud +136.5 meV/Fe)  S_int(P1)   +35.52 ueV  S_int(near)   +36.06 ueV  near/P1 1.015  null ZA-ZB +0.0000  E(neel)-E(neel,A) +136.53 meV/Fe
+   O2   class 2 (c111_ud +171.1 meV/Fe)  S_int(P1)   +23.07 ueV  S_int(near)   +23.50 ueV  near/P1 1.019  null ZA-ZB -  E(neel)-E(neel,A) +171.07 meV/Fe
+
+== cost: WALL of pw.x outputs per variant (node-h): A 1.87  k6 0.57  e110 0.48  c12 0.51  H 2.67  U3 0.88  U4 0.90  U5 0.92  U6 0.93  U7 0.94  H6 1.70  H7 1.56  O1 1.10  O2 0.75
+   total 15.78 node-h = 883 core-h (56 cores)

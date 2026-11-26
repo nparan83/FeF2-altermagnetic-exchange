@@ -1,0 +1,21 @@
+A sites in cell: [(np.int64(0), np.int64(0), np.int64(0)), (np.int64(1), np.int64(0), np.int64(0)), (np.int64(1), np.int64(1), np.int64(0)), (np.int64(2), np.int64(1), np.int64(0))]  -> nFe = 8
+== stripe P1/tP1
+   shell (par,per,n3)=(0, 2, 0) D r= 6.643 coeff  -8.0
+   shell (par,per,n3)=(0, 2, 0) V r= 6.643 coeff  +8.0
+   shell (par,per,n3)=(0, 2, 1) D r= 7.421 coeff -16.0
+   shell (par,per,n3)=(0, 2, 1) V r= 7.421 coeff +16.0
+   shell (par,per,n3)=(0, 2, 2) D r= 9.376 coeff -16.0
+   shell (par,per,n3)=(0, 2, 2) V r= 9.376 coeff +16.0
+   shell (par,per,n3)=(0, 2, 3) D r=11.943 coeff -16.0
+   shell (par,per,n3)=(0, 2, 3) V r=11.943 coeff +16.0
+   inter max diff 0
+== near nA/nB
+   shell (par,per,n3)=(0, 2, 0) D r= 6.643 coeff  -4.0
+   shell (par,per,n3)=(0, 2, 0) V r= 6.643 coeff  +4.0
+   shell (par,per,n3)=(0, 2, 1) D r= 7.421 coeff  -8.0
+   shell (par,per,n3)=(0, 2, 1) V r= 7.421 coeff  +8.0
+   shell (par,per,n3)=(0, 2, 2) D r= 9.376 coeff  -8.0
+   shell (par,per,n3)=(0, 2, 2) V r= 9.376 coeff  +8.0
+   shell (par,per,n3)=(0, 2, 3) D r=11.943 coeff  -8.0
+   shell (par,per,n3)=(0, 2, 3) V r=11.943 coeff  +8.0
+   inter max diff 0

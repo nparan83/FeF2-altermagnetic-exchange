@@ -1,0 +1,8 @@
+# target = lowest-energy c111_ud (m=1); try order: 1 2 3 4 5
+sub 0 0.8030 0.0000 0.0000 -0.0000 0.5960
+sub 1 -0.8030 0.0000 0.0000 -0.0000 0.5960
+# m=1  E-Emin =     0.00 meV/Fe  mag 3.781  target  vec 0.80 0.00 0.00 -0.00 0.60
+# m=2  E-Emin =   136.53 meV/Fe  mag 3.787  other  vec 0.00 0.00 -0.00 1.00 -0.00
+# m=3  E-Emin =   171.07 meV/Fe  mag 3.790  other  vec 0.00 -0.71 -0.71 -0.00 -0.00
+# m=4  E-Emin =   812.71 meV/Fe  mag 3.826  other  vec -0.00 0.71 -0.71 0.00 0.00
+# m=5  E-Emin =  1196.92 meV/Fe  mag 3.847  other  vec -0.60 0.00 0.00 -0.00 0.80

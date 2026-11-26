@@ -1,0 +1,1 @@
+variant U3 cell R4 U 3.0 u 0.3008929724 ecut 90/1080 k 4 2 8 nr 144 288 72 nrs 80 160 40 conv 1.0d-10 beta 0.3

@@ -1,0 +1,19 @@
+A sites 8
+== I1 - tI1  (x J S^2, per 48-atom cell); inter max diff 0
+   (par,per,n3)=(0,2,0) FF r= 6.643  coeff -16.0
+   (par,per,n3)=(0,2,0) P  r= 6.643  coeff +16.0
+   (par,per,n3)=(0,2,1) FF r= 7.421  coeff -32.0
+   (par,per,n3)=(0,2,1) P  r= 7.421  coeff +32.0
+   (par,per,n3)=(0,2,2) FF r= 9.376  coeff -32.0
+   (par,per,n3)=(0,2,2) P  r= 9.376  coeff +32.0
+   (par,per,n3)=(0,2,3) FF r=11.943  coeff -32.0
+   (par,per,n3)=(0,2,3) P  r=11.943  coeff +32.0
+== H1 - tH1  (x J S^2, per 48-atom cell); inter max diff 0
+   (par,per,n3)=(0,2,0) FF r= 6.643  coeff -16.0
+   (par,per,n3)=(0,2,0) P  r= 6.643  coeff +16.0
+   (par,per,n3)=(0,2,1) FF r= 7.421  coeff +32.0
+   (par,per,n3)=(0,2,1) P  r= 7.421  coeff -32.0
+   (par,per,n3)=(0,2,2) FF r= 9.376  coeff -32.0
+   (par,per,n3)=(0,2,2) P  r= 9.376  coeff +32.0
+   (par,per,n3)=(0,2,3) FF r=11.943  coeff +32.0
+   (par,per,n3)=(0,2,3) P  r=11.943  coeff -32.0

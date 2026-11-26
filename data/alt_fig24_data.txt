@@ -1,0 +1,45 @@
+# Fig. 2/4 data (Claude cell). U* = 6.38 eV (J2 = 0.46 meV)
+U 3.00  S_int +30.45  S_near +31.08  J2 0.9329  S_int/J2 0.0326  (J7a+J7b)/J2 0.0485
+U 4.00  S_int +25.55  S_near +26.02  J2 0.7542  S_int/J2 0.0339  (J7a+J7b)/J2 0.0475
+U 4.51  S_int +23.10  S_near +23.51  J2 0.6774  S_int/J2 0.0341  (J7a+J7b)/J2 0.0466
+U 5.00  S_int +20.85  S_near +21.22  J2 0.6113  S_int/J2 0.0341  (J7a+J7b)/J2 0.0461
+U 6.00  S_int +16.65  S_near +16.91  J2 0.4957  S_int/J2 0.0336  (J7a+J7b)/J2 0.0444
+U 7.00  S_int +12.98  S_near +13.19  J2 0.4013  S_int/J2 0.0323  (J7a+J7b)/J2 0.0424
+S_half U 4.51 +25.59 ueV  S_half/J2 0.0378  S_half/S_int 1.108
+S_half U 6.00 +17.52 ueV  S_half/J2 0.0353  S_half/S_int 1.052
+S_half U 7.00 +13.27 ueV  S_half/J2 0.0331  S_half/S_int 1.022
+S_half(U_LR) +25.59 ueV; J2-scaled 17.38; at U* (interp.) 15.91 ueV; doublet fit 11.0(0.3); polarized INS 10(3) ueV
+ratio DFT/polarized: U_LR 2.56  J2-scaled 1.74  U* 1.59 ;  DFT/doublet fit: 2.33 1.58 1.45
+orbital A  S_int +23.10 ueV  E-E_A +0.00 meV/Fe
+orbital O1  S_int +35.52 ueV  E-E_A +136.53 meV/Fe
+orbital O2  S_int +23.07 ueV  E-E_A +171.07 meV/Fe
+EFG U 3.00 m 2 (dxz+dyz)       eQVcc/4 -0.0810 cm/s  dE_Q +4.249 mm/s  eta 0.230  c along x
+EFG U 3.00 m 4 (dyz-dxz)       eQVcc/4 -0.0791 cm/s  dE_Q +2.379 mm/s  eta 0.357  c along y
+EFG U 3.00 m 1 dx2-y2          eQVcc/4 +0.1655 cm/s  dE_Q +3.477 mm/s  eta 0.556  c along z
+EFG U 3.00 m 3 ground          eQVcc/4 -0.0386 cm/s  dE_Q +2.123 mm/s  eta 0.263  c along x
+EFG U 3.00 m 5 ground          eQVcc/4 -0.0386 cm/s  dE_Q +2.123 mm/s  eta 0.263  c along x
+EFG U 4.00 m 3 (dxz+dyz)       eQVcc/4 -0.0815 cm/s  dE_Q +4.277 mm/s  eta 0.231  c along x
+EFG U 4.00 m 4 (dyz-dxz)       eQVcc/4 -0.0799 cm/s  dE_Q +2.413 mm/s  eta 0.352  c along y
+EFG U 4.00 m 5 -0.6dz2+0.8dxy  eQVcc/4 +0.0419 cm/s  dE_Q -4.421 mm/s  eta 0.599  c along x
+EFG U 4.00 m 1 dx2-y2          eQVcc/4 +0.1668 cm/s  dE_Q +3.503 mm/s  eta 0.554  c along z
+EFG U 4.00 m 2 ground          eQVcc/4 -0.0397 cm/s  dE_Q +2.150 mm/s  eta 0.254  c along x
+EFG U 4.51 m 3 (dxz+dyz)       eQVcc/4 -0.0817 cm/s  dE_Q +4.290 mm/s  eta 0.231  c along x
+EFG U 4.51 m 4 (dyz-dxz)       eQVcc/4 -0.0803 cm/s  dE_Q +2.427 mm/s  eta 0.350  c along y
+EFG U 4.51 m 5 -0.6dz2+0.8dxy  eQVcc/4 +0.0431 cm/s  dE_Q -4.454 mm/s  eta 0.591  c along x
+EFG U 4.51 m 2 dx2-y2          eQVcc/4 +0.1674 cm/s  dE_Q +3.514 mm/s  eta 0.553  c along z
+EFG U 4.51 m 1 ground          eQVcc/4 -0.0401 cm/s  dE_Q +2.163 mm/s  eta 0.250  c along x
+EFG U 5.00 m 3 (dxz+dyz)       eQVcc/4 -0.0819 cm/s  dE_Q +4.301 mm/s  eta 0.231  c along x
+EFG U 5.00 m 4 (dyz-dxz)       eQVcc/4 -0.0806 cm/s  dE_Q +2.440 mm/s  eta 0.348  c along y
+EFG U 5.00 m 5 -0.6dz2+0.8dxy  eQVcc/4 +0.0441 cm/s  dE_Q -4.478 mm/s  eta 0.584  c along x
+EFG U 5.00 m 2 dx2-y2          eQVcc/4 +0.1679 cm/s  dE_Q +3.524 mm/s  eta 0.552  c along z
+EFG U 5.00 m 1 ground          eQVcc/4 -0.0406 cm/s  dE_Q +2.173 mm/s  eta 0.246  c along x
+EFG U 6.00 m 3 (dxz+dyz)       eQVcc/4 -0.0823 cm/s  dE_Q +4.321 mm/s  eta 0.232  c along x
+EFG U 6.00 m 4 (dyz-dxz)       eQVcc/4 -0.0812 cm/s  dE_Q +2.464 mm/s  eta 0.345  c along y
+EFG U 6.00 m 5 -0.6dz2+0.8dxy  eQVcc/4 +0.0458 cm/s  dE_Q -4.517 mm/s  eta 0.573  c along x
+EFG U 6.00 m 2 dx2-y2          eQVcc/4 +0.1687 cm/s  dE_Q +3.541 mm/s  eta 0.551  c along z
+EFG U 6.00 m 1 ground          eQVcc/4 -0.0413 cm/s  dE_Q +2.193 mm/s  eta 0.239  c along x
+EFG U 7.00 m 3 (dxz+dyz)       eQVcc/4 -0.0826 cm/s  dE_Q +4.338 mm/s  eta 0.231  c along x
+EFG U 7.00 m 4 (dyz-dxz)       eQVcc/4 -0.0818 cm/s  dE_Q +2.484 mm/s  eta 0.343  c along y
+EFG U 7.00 m 5 -0.6dz2+0.8dxy  eQVcc/4 +0.0472 cm/s  dE_Q -4.547 mm/s  eta 0.564  c along x
+EFG U 7.00 m 2 dx2-y2          eQVcc/4 +0.1695 cm/s  dE_Q +3.557 mm/s  eta 0.549  c along z
+EFG U 7.00 m 1 ground          eQVcc/4 -0.0421 cm/s  dE_Q +2.211 mm/s  eta 0.232  c along x

@@ -1,0 +1,10 @@
+# direct doublet fit of the Sears (H,H,1.5) map (fig3_maps.pkl), |H| < 0.5, 50 columns, 1622 points
+dJ7 = 11.04 +- 0.22 ueV (curvature)  bootstrap 10.87 +- 0.29 ueV  sigma_g 32.4 ueV  sigma_l 97.6 ueV
+variant narrow E window  dJ7 = 10.89 ueV
+variant wide E window    dJ7 = 11.11 ueV
+variant |H| < 0.4        dJ7 = 10.96 ueV
+variant kinematic sigma(H) dJ7 = 10.94 ueV
+DFT U_LR = 4.51              dJ7 =  25.59 ueV  ratio to fit 2.32  dchi2 = 4173
+DFT, J2 scaled to neutron    dJ7 =  17.38 ueV  ratio to fit 1.57  dchi2 = 958
+DFT U* = 6.38                dJ7 =  15.91 ueV  ratio to fit 1.44  dchi2 = 564
+Sears illustrative           dJ7 =   5.00 ueV  ratio to fit 0.45  dchi2 = 309

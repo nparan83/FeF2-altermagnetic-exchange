@@ -1,0 +1,8 @@
+base doublet |H|<0.5: dJ7 = 11.04 ueV  sg 32.4  sl 97.6  RSS 0.09979  N 1622
+H > 0 only             dJ7 = 10.88 ueV  sg 34.8  sl 97.3
+H < 0 only             dJ7 = 11.21 ueV  sg 30.0  sl 98.1
+Poisson-like weights   dJ7 = 11.33 ueV  sg 35.2  sl 90.9
+free branch weight     dJ7 = 11.04 ueV  sg 32.3  sl 97.7  w = 0.512
+single peak, sigma_g^2 = sg^2 + (s sin^2 2piH)^2: s = 71.3 ueV  sg 29.8  sl 101.0  RSS 0.10293  (doublet RSS 0.09979, ratio 1.031)
+cut1: corr(err^2, I) = 0.96; err/sqrt(I) median 0.035, err median 0.0023
+cut2: corr(err^2, I) = 0.95; err/sqrt(I) median 0.033, err median 0.0017

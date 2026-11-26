@@ -1,0 +1,9 @@
+&inputgipaw
+  job = 'efg'
+  prefix = 'efg_m5'
+  tmp_dir = './tmp_m5/'
+  verbosity = 'high'
+  Q_efg(1) = 16.0
+  Q_efg(2) = 16.0
+  Q_efg(3) = 0.0
+/

@@ -1,0 +1,1 @@
+variant H6 cell R8 U 6.0 u 0.3008929724 ecut 90/1080 k 4 2 4 nr 144 288 144 nrs 80 160 80 conv 1.0d-10 beta 0.3

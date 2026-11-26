@@ -1,0 +1,23 @@
+A sites in cell: [(np.int64(0), np.int64(0), np.int64(0)), (np.int64(1), np.int64(0), np.int64(0)), (np.int64(1), np.int64(1), np.int64(0)), (np.int64(2), np.int64(1), np.int64(0))]  -> nFe = 8
+
+== P1: E(C) - E(tau C) coefficients (x J S^2, per 24-atom cell), intra-sublattice shells:
+   shell (par,per,n3)=(0, 2, 0) type D  r= 6.643 A  coeff   -8.0
+   shell (par,per,n3)=(0, 2, 0) type V  r= 6.643 A  coeff   +8.0
+   shell (par,per,n3)=(0, 2, 1) type D  r= 7.421 A  coeff  -16.0
+   shell (par,per,n3)=(0, 2, 1) type V  r= 7.421 A  coeff  +16.0
+   shell (par,per,n3)=(0, 2, 2) type D  r= 9.376 A  coeff  -16.0
+   shell (par,per,n3)=(0, 2, 2) type V  r= 9.376 A  coeff  +16.0
+   shell (par,per,n3)=(0, 2, 3) type D  r=11.943 A  coeff  -16.0
+   shell (par,per,n3)=(0, 2, 3) type V  r=11.943 A  coeff  +16.0
+   inter-sublattice: max |diff| over all A-B shells = 0.0e+00 ; sums in C: {np.float64(13.795): 0, np.float64(12.963): 0, np.float64(12.09): 0}
+
+== P2: E(C) - E(tau C) coefficients (x J S^2, per 24-atom cell), intra-sublattice shells:
+   shell (par,per,n3)=(0, 2, 0) type D  r= 6.643 A  coeff   -8.0
+   shell (par,per,n3)=(0, 2, 0) type V  r= 6.643 A  coeff   +8.0
+   shell (par,per,n3)=(0, 2, 1) type D  r= 7.421 A  coeff  -16.0
+   shell (par,per,n3)=(0, 2, 1) type V  r= 7.421 A  coeff  +16.0
+   shell (par,per,n3)=(0, 2, 2) type D  r= 9.376 A  coeff  -16.0
+   shell (par,per,n3)=(0, 2, 2) type V  r= 9.376 A  coeff  +16.0
+   shell (par,per,n3)=(0, 2, 3) type D  r=11.943 A  coeff  -16.0
+   shell (par,per,n3)=(0, 2, 3) type V  r=11.943 A  coeff  +16.0
+   inter-sublattice: max |diff| over all A-B shells = 0.0e+00 ; sums in C: {np.float64(13.795): np.int64(0), np.float64(12.963): np.int64(0), np.float64(12.09): np.int64(0)}

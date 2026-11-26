@@ -1,0 +1,2 @@
+variant O2 cell R4 U 4.51 u 0.3008929724 ecut 90/1080 k 4 2 8 nr 144 288 72 nrs 80 160 40 conv 1.0d-10 beta 0.3
+orbital class 2 (c111_ud E-Emin 171.07 meV/Fe): sub0 0.000 -0.707 -0.707 -0.000 -0.000  sub1 0.000 -0.707 0.707 0.000 0.000

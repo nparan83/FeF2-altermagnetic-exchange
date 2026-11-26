@@ -1,0 +1,10 @@
+start A +0.25 B +0.04 eta 1 -> A +0.2120  B = eQV_cc/4 -0.0429 cm/s  eta_c +4.96  resid 1.0e-14
+start A +0.25 B +0.04 eta 5 -> A +0.2120  B = eQV_cc/4 -0.0429 cm/s  eta_c +4.96  resid 2.5e-11
+start A +0.25 B -0.04 eta 1 -> A +0.2120  B = eQV_cc/4 -0.0429 cm/s  eta_c +4.96  resid 4.9e-15
+start A +0.25 B -0.04 eta 5 -> A +0.2120  B = eQV_cc/4 -0.0429 cm/s  eta_c +4.96  resid 9.9e-10
+start A -0.25 B +0.04 eta 1 -> A -0.2120  B = eQV_cc/4 -0.0429 cm/s  eta_c +4.96  resid 7.2e-15
+start A -0.25 B +0.04 eta 5 -> A -0.2120  B = eQV_cc/4 -0.0429 cm/s  eta_c +4.96  resid 2.5e-11
+start A -0.25 B -0.04 eta 1 -> A -0.2120  B = eQV_cc/4 -0.0429 cm/s  eta_c +4.96  resid 5.2e-15
+start A -0.25 B -0.04 eta 5 -> A -0.2120  B = eQV_cc/4 -0.0429 cm/s  eta_c +4.96  resid 9.8e-10
+check Tr H^3 = -0.023137, 12 A^2 B = -0.023137
+sum of cubed levels -0.0232 (cm/s)^3 -> B = -0.0429 cm/s for |A| = 0.212 cm/s

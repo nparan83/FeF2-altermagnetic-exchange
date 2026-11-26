@@ -1,0 +1,10 @@
+# dJ7 at half-integer L (= S_half; meV x 1e3 = ueV) and the width each model predicts at H = 1/4, L = 1.5
+# source                                  S_half(ueV)  M1 width  M2 width(sigma)  M2f width(FWHM)
+fit M1 (both L)                              5.14      68.6      39.9      70.2
+fit M2 (both L)                             12.55     127.9      72.6     167.3
+fit M2f (both L)                             5.33      70.1      40.5      72.6
+DFT U_LR=4.51 (S_half)                      25.58     232.1     144.9     340.8
+DFT scaled to J2(neutron)                   17.37     166.5      98.9     231.4
+DFT at U*=6.38 (direct S_half)              15.91     154.8      90.8     212.1
+Sears et al. illustrative value                5.00   (their Fig. 3(b) solid line: 28 + 40 = 68 ueV)
+data near H = +-1/4 (digitised, |H|-0.25| < 0.04): mean width 71.2 ueV, n = 15
