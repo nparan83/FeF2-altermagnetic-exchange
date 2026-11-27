@@ -1,8 +1,12 @@
 # FeF2-altermagnetic-exchange
 
+[![DOI](https://zenodo.org/badge/github/1472978188.svg)](https://doi.org/10.5281/zenodo.24579039)
+
 Data and code for
 
 > N. Paran, *Altermagnetic exchange anisotropy of FeF₂ from symmetry-paired DFT+U energies: comparison with neutron scattering and Mössbauer spectroscopy*, submitted to Physica Scripta (2026).
+
+Archived at Zenodo: doi:[10.5281/zenodo.24579039](https://doi.org/10.5281/zenodo.24579039) (all versions; v1.0: 10.5281/zenodo.24579040).
 
 Every number in the tables and figures of the article can be traced to a file in this repository; the map is given below. The DFT+U and EFG calculations were run with Quantum ESPRESSO 7.2 and QE-GIPAW 7.2 on the TRUBA cluster (TÜBİTAK ULAKBİM). The analysis and figure scripts need Python 3 with NumPy, SciPy and Matplotlib.
 
