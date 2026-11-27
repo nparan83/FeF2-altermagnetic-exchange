@@ -1,6 +1,6 @@
 # FeF2-altermagnetic-exchange
 
-[![DOI](https://zenodo.org/badge/github/1472978188.svg)](https://doi.org/10.5281/zenodo.24579039)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24579039.svg)](https://doi.org/10.5281/zenodo.24579039)
 
 Data and code for
 
