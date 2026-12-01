@@ -60,7 +60,7 @@ ax[0].axhspan(DJS - DJSE, DJS + DJSE, color='0.85', lw=0); ax[0].axhspan(DJX - D
 ax[0].text(2.95, DJS + DJSE + 0.3, 'polarized INS', fontsize=7.5, ha='left', va='bottom'); ax[0].text(2.95, DJX - DJXE - 0.4, 'doublet fit', fontsize=7.5, ha='left', va='top')
 ax[0].axvline(4.51, color='k', lw=0.6, ls=':'); ax[0].axvline(Ustar, color='C2', lw=0.6, ls=':')
 ax[0].text(4.56, 1.0, r'$U_{\rm LR}$', fontsize=8); ax[0].text(Ustar + 0.05, 1.0, r'$U^*$', fontsize=8, color='C2')
-ax[0].set_xlabel('$U$ (eV)'); ax[0].set_ylabel(r'$J_{7a}-J_{7b}$ shell sum ($\mu$eV)'); ax[0].set_xlim(2.85, 7.15); ax[0].set_ylim(0, 36); ax[0].legend(loc='upper right', handlelength=1.6); ax[0].set_title('(a)', loc='left')
+ax[0].set_xlabel('$U$ (eV)'); ax[0].set_ylabel(r'$J_{7a}-J_{7b}$ shell sum ($\mu$eV)'); ax[0].set_xlim(2.85, 7.15); ax[0].set_ylim(0, 40); ax[0].legend(loc='upper right', handlelength=1.6, borderaxespad=0.3); ax[0].set_title('(a)', loc='left')
 ax[1].plot(U, SINT * 1e-3 / J2, 'o-', color='C0', ms=4, label=r'$S_{\rm int}/J_2$ (DFT)'); ax[1].plot(UHs, SHs * 1e-3 / J2H, 'D-', color='C3', ms=4, label=r'$S_{\rm half}/J_2$ (DFT)'); ax[1].plot(U, 2 * J7 / J2, '^-', color='C1', ms=4, label=r'$(J_{7a}+J_{7b})/J_2$ (DFT)')
 ax[1].axhline(J7N / J2N, color='C1', ls='--', lw=1, label=r'$(J_{7a}+J_{7b})/J_2$, Sears'); ax[1].axhline(J7S / J2N, color='C1', ls=':', lw=1.2, label=r'$(J_{7a}+J_{7b})/J_2$, Smith')
 ax[1].axhline(DJS * 1e-3 / J2N, color='C3', ls=':', lw=1.2, label=r'$(J_{7a}-J_{7b})/J_2$, Smith')
